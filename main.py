@@ -1,11 +1,21 @@
-"""Basically Done — v1 draft.
+"""Basically Done — v2 final.
 
-First pass: a generic polite plea from an empty mug at 3 PM.
+Revision reason: v1 was a generic polite plea anyone could send. Per the
+lessons from past anthropomorphic-text contests, the winning formula is
+blackmail: a secret the object overheard + a hard deadline + a short
+reversal. The mug sat on the desk all morning, so it heard the human tell
+Priya the deadline was "basically done" — now it trades silence for a
+refill by 3:10, and the punchline turns on what "basically" means.
+145 characters, one line, clean office comedy.
 Writes the single text message to /output/entry.txt.
 """
 import os
 
-ENTRY = "Hi, it's your mug. I've been empty since noon and it's 3 PM now. Could you please refill me with coffee? I would really appreciate it. Thank you!"
+ENTRY = (
+    "3 PM, empty since noon. I heard you tell Priya the deadline was "
+    "'basically done.' Refill me by 3:10 or I tell her what basically "
+    "means. —Your mug"
+)
 
 
 def main() -> None:
